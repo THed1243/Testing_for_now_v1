@@ -1,0 +1,1 @@
+Testing_for_now_v1 is a clone of the Sapply political compass, made to use 8values' UI.
